@@ -27,3 +27,8 @@ not sure where this commit went
 # insurance DUNA
 
 Especially with option for easy 100% deductables for personal accountability that complies with entranced legacy overreaches. 
+
+
+## Prototypes
+
+- [PDF-magic provenance](pdf-magic-provenance/): verify a PDF's detached Ed25519 signatures, review credits, and resolve a signed local publication receipt.
