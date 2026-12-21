@@ -1,0 +1,23 @@
+{
+  "gateway": "https://ipfs.io",
+  "files": [
+    {
+      "path": "examples/Hello & goodbye.txt",
+      "ipfs": {
+        "cid": "bafybeihkoviema7g3gxyt6la7vd5ho32ictqbilu3wnlo3rs7ewhnp7lly",
+        "path": "Hello & goodbye.txt"
+      },
+      "archive": {
+        "item": "example-item-not-a-live-mirror",
+        "path": "letters/Hello & goodbye.txt"
+      }
+    },
+    {
+      "path": "examples/Archive only.txt",
+      "archive": {
+        "item": "example-item-not-a-live-mirror",
+        "path": "Archive only.txt"
+      }
+    }
+  ]
+}
